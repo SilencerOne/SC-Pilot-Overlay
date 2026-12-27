@@ -17,25 +17,39 @@ Lock a target in **Star Citizen** (Borderless Windowed mode) and press your scan
 - **Main Organization (`Name (SID)`)**
 - **Nation & Languages**
 
-## Navigation Shard & Cockpit Alerts
+## Screenshots
 
-- **On Demand Navigation Shard (`F6`):** Always starts hidden so your screen stays clean. Press `F6` whenever you want to paste target coordinates (including TripDisruptor lines) or track `/showlocation` fixes from your clipboard using deep space reference points. Lock it into a compact Flight Mode to make it click through while you fly.
+| Pilot HUD Overlay | Quantum Travel HUD |
+| :---: | :---: |
+| ![Pilot HUD Overlay](docs/screenshots/pilot_hud.png) | ![Quantum Travel HUD](docs/screenshots/telemetry_quantum.png) |
+| **3D Final Approach & ILS Tunnel** | **Beacon Mode (Saved Positions)** |
+| ![Navigation Final Approach](docs/screenshots/nav_final_approach.png) | ![Navigation Beacon Mode](docs/screenshots/nav_beacons.png) |
+| **Cockpit Telemetry Warning** | **Settings Dialog** |
+| ![Telemetry Warning](docs/screenshots/telemetry_alert.png) | ![Settings Dialog](docs/screenshots/settings.png) |
+
+## Navigation Shard, Beacon Mode & Cockpit Alerts
+
+- **On Demand Navigation Shard:** Always starts hidden so your screen stays clean. Open it via your chosen hotkey or the tray menu whenever you want to paste target coordinates (including TripDisruptor lines), track `/showlocation` fixes from your clipboard, or use the optional **Comfort Auto-Polling** mode for live 3D flight-vector guidance — plus **live Quantum Travel interpolation and optimal QT drop-out guidance** (`DROP @ ...` / `DROP OUT NOW!`) when telemetry is active. Lock it into a compact Flight Mode to make it click through while you fly.
+- **Beacon Mode (Save & Return to Any Position):** Park your ship in deep space, mark a wreck, or drop a loot stash marker with one click (`SAVE` or the `BEACONS` drawer inside the Navigation Shard). Beacons are saved persistently with custom names so you can navigate straight back to them anytime or copy coordinates for wingmen.
 - **Star Citizen 5.0 Live Telemetry (Optional):** Connect locally to Star Citizen's built in Game Telemetry stream with your in game passphrase for smoother live distance estimates and instant ship status. If disabled or unavailable, everything falls back quietly to standard fixes.
-- **Graphical Cockpit Alerts & Hints:** Enabled by default whenever telemetry is active — opens a sleek, animated Obsidian-Glass HUD card with custom vector emblems, pulsing danger/caution highlights, and graphical status bars only when something needs your attention (such as a missing helmet or dropping oxygen, low fuel, landing gear down, low vitals, or optional Armistice Zone perimeter hints).
+- **Graphical Cockpit Alerts & Quantum Travel HUD:** Enabled by default whenever telemetry is active — opens a sleek, animated Obsidian-Glass HUD card with custom vector emblems, an animated **Quantum Travel route tracker** (moving arrow, centered progress percentage, remaining distance, and prominent ETE countdown for the entire jump), pulsing danger/caution highlights, and graphical status bars only when needed (**live Helmet On/Off detection** via `Game.log`, O2 drop, low fuel, **airborne landing gear down**, low vitals, or 3-second Armistice Zone notices).
 
 ## What Makes It Nice to Fly With
 
-- **Stays Out of Your Way:** Transparent when locked so it never steals your mouse, with smooth fade animations, automatic hiding, corner presets, and an optional compact mini mode.
-- **Finds Your Cockpit Layout Automatically:** Aligns itself to your ship HUD and MFDs on both 16:9 and ultrawide 21:9 screens, whether your scan MFD sits on the left, center, or right.
+- **Stays Out of Your Way:** Transparent when locked so it never steals your mouse, with smooth fade animations, automatic hiding, corner presets, an optional compact mini mode, and a 1-click **Screenshot / Stream Mode** in the tray & Settings when you want to capture or stream the HUD.
+- **Finds Your Cockpit Layout Automatically:** Aligns itself to your ship HUD, MFDs, and Visor Chat on both 16:9 and ultrawide 21:9 screens, whether your scan MFD sits on the left, center, or right.
 - **Ignores Your Wingmen First:** Prefers white neutral and red hostile targets over green party members, so squadmates flying next to you will not hijack your scan unless they are the only ship in view.
-- **Ready for Any Stick Setup:** Works with keyboard, mouse, and HOTAS or HOSAS flight sticks (even dual sticks with 128+ buttons). Includes quick manual handle search (`F10`), instant pause (`F9`), and Navigation Shard toggle (`F6`).
+- **Fully Customizable Hotkeys & Stick Support:** Bind your own preferred keyboard keys, mouse buttons, or HOTAS / HOSAS flight stick buttons (even dual sticks with 128+ buttons) in **Settings → Hotkeys** for scanning, pausing/resuming OCR, quick manual handle search, toggling the Navigation Shard, and toggling Comfort Auto-Polling.
 - **Session History:** Keeps a clean log of pilots you scanned during your session so you can bring back any card, copy a handle, or open their RSI profile with one click.
 - **100% External & EAC Safe:** Runs purely as a desktop overlay with no game hooks, no injection, and no modified game files.
 
-## Privacy & Local Processing
+## Privacy, Local Processing & Data Sources
 
-- **100% Local Processing:** Screen capture, name recognition, navigation math, and alert checks happen entirely on your own PC. Screenshots, scan history, and your settings never leave your machine.
-- **Only Uses Official RSI Sources:** During gameplay, the app only reads the public **Roberts Space Industries (`robertsspaceindustries.com`)** citizen profile page, optional Star Citizen deep space reference coordinates, and optionally your own local Star Citizen telemetry stream on your PC.
+- **100% Local Processing:** Screen capture, name recognition, navigation math, saved beacons, and alert checks happen entirely on your own PC. Screenshots, scan history, and your settings never leave your machine.
+- **Transparent Data Sources:**
+  - Public **Roberts Space Industries (`robertsspaceindustries.com`)** citizen profile pages for pilot lookups.
+  - **[StarCitizenWiki/scunpacked-data](https://github.com/StarCitizenWiki/scunpacked-data)** (`starmap_positions.json`) for Star Citizen deep-space reference coordinates, planets, moons, stations, and orbital markers (cached locally with offline fallback).
+  - Your own local Star Citizen telemetry stream (`127.0.0.1:2942`) and read-only local `Game.log` for helmet equip state.
 - **No External Dependencies & No Phone Home:** No third party servers, no accounts, no analytics, and no tracking. On launch, it only runs a quiet read only check on GitHub Releases to see if a newer version is out, without sending any user or gameplay data.
 
 ## Download
@@ -49,11 +63,12 @@ Lock a target in **Star Citizen** (Borderless Windowed mode) and press your scan
 
 1. **Download** `sc-pilot-overlay.exe` (Windows) or `sc-pilot-overlay` (Linux) from the table above.
 2. **Set Star Citizen** to **Borderless Windowed** mode and launch SC Pilot Overlay.
-3. **Open Settings** from the system tray icon to bind your scan key or flight stick button, then fly and scan:
-   - **`F8`**: Trigger scan (or bind your stick or ping button)
-   - **`F9`**: Pause or resume scanning
-   - **`F10`**: Open quick manual handle search
-   - **`F6`**: Toggle the Navigation Shard
+3. **Open Settings → Hotkeys** from the system tray icon and bind **your own preferred keys or flight stick buttons** for:
+   - **Trigger Scan** (can also share your in-game target or ping button with a configurable delay)
+   - **Pause / Resume Scanning**
+   - **Manual Handle Search**
+   - **Toggle Navigation Shard**
+   - **Toggle Comfort Auto-Polling** (`/showlocation`)
 
 ## Linux Notes (X11 & Wayland)
 
