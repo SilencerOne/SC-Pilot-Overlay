@@ -26,11 +26,14 @@ Lock a target in **Star Citizen** (Borderless Windowed mode) and press your scan
 | ![Navigation Final Approach](docs/screenshots/nav_final_approach.png) | ![Navigation Beacon Mode](docs/screenshots/nav_beacons.png) |
 | **Cockpit Telemetry Warning** | **Settings Dialog** |
 | ![Telemetry Warning](docs/screenshots/telemetry_alert.png) | ![Settings Dialog](docs/screenshots/settings.png) |
+| **Chat Screenshot Recording** | |
+| ![Chat Recording](docs/screenshots/settings_chat_recording.png) | |
 
 ## Navigation Shard, Beacon Mode & Cockpit Alerts
 
-- **On Demand Navigation Shard:** Always starts hidden so your screen stays clean. Open it via your chosen hotkey or the tray menu whenever you want to paste target coordinates (including TripDisruptor lines), track `/showlocation` fixes from your clipboard, or use the optional **Comfort Auto-Polling** mode for live 3D flight-vector guidance — plus **live Quantum Travel interpolation and optimal QT drop-out guidance** (`DROP @ ...` / `DROP OUT NOW!`) when telemetry is active. Lock it into a compact Flight Mode to make it click through while you fly.
+- **On Demand Navigation Shard (Auto Mode Default):** Always starts hidden so your screen stays clean. Open it via your chosen hotkey or the tray menu whenever you want to paste target coordinates (including TripDisruptor lines), track `/showlocation` fixes from your clipboard, or start **Auto-Polling** (with optional **Obfuscation Mode** using random 2–7 s intervals) for live 3D flight-vector guidance — including a **3D ILS glide-path tunnel**, live **CPA miss-distance vector**, automatic zoom scale (`250 km` down to `500 m`), meter countdown below 1 km, and **live Quantum Travel interpolation & drop-out guidance** (`DROP @ ...` / `DROP OUT NOW!`). Switch between clean **Auto Mode** and **Manual Anchor Mode** with one click in the header, or lock into compact Flight Mode.
 - **Beacon Mode (Save & Return to Any Position):** Park your ship in deep space, mark a wreck, or drop a loot stash marker with one click (`SAVE` or the `BEACONS` drawer inside the Navigation Shard). Beacons are saved persistently with custom names so you can navigate straight back to them anytime or copy coordinates for wingmen.
+- **Space-Efficient Chat Screenshot Recording:** Capture funny or memorable Star Citizen chat moments automatically from your calibrated Chat Window (Zone 4) under **Settings → Chat Recording** (or via System Tray / optional custom hotkey). Configurable interval (default 3 s), custom target folder, `chat_YYYY-MM-DD_HH-MM-SS.webp` filenames, WebP compression, and automatic unchanged-frame skipping to save disk space.
 - **Star Citizen 5.0 Live Telemetry (Optional):** Connect locally to Star Citizen's built in Game Telemetry stream with your in game passphrase for smoother live distance estimates and instant ship status. If disabled or unavailable, everything falls back quietly to standard fixes.
 - **Graphical Cockpit Alerts & Quantum Travel HUD:** Enabled by default whenever telemetry is active — opens a sleek, animated Obsidian-Glass HUD card with custom vector emblems, an animated **Quantum Travel route tracker** (moving arrow, centered progress percentage, remaining distance, and prominent ETE countdown for the entire jump), pulsing danger/caution highlights, and graphical status bars only when needed (**live Helmet On/Off detection** via `Game.log`, O2 drop, low fuel, **airborne landing gear down**, low vitals, or 3-second Armistice Zone notices).
 
@@ -39,7 +42,7 @@ Lock a target in **Star Citizen** (Borderless Windowed mode) and press your scan
 - **Stays Out of Your Way:** Transparent when locked so it never steals your mouse, with smooth fade animations, automatic hiding, corner presets, an optional compact mini mode, and a 1-click **Screenshot / Stream Mode** in the tray & Settings when you want to capture or stream the HUD.
 - **Finds Your Cockpit Layout Automatically:** Aligns itself to your ship HUD, MFDs, and Visor Chat on both 16:9 and ultrawide 21:9 screens, whether your scan MFD sits on the left, center, or right.
 - **Ignores Your Wingmen First:** Prefers white neutral and red hostile targets over green party members, so squadmates flying next to you will not hijack your scan unless they are the only ship in view.
-- **Fully Customizable Hotkeys & Stick Support:** Bind your own preferred keyboard keys, mouse buttons, or HOTAS / HOSAS flight stick buttons (even dual sticks with 128+ buttons) in **Settings → Hotkeys** for scanning, pausing/resuming OCR, quick manual handle search, toggling the Navigation Shard, and toggling Comfort Auto-Polling.
+- **Fully Customizable Hotkeys & Stick Support:** Bind your own preferred keyboard keys, mouse buttons, or HOTAS / HOSAS flight stick buttons (even dual sticks with 128+ buttons) in **Settings → Hotkeys** for scanning, pausing/resuming OCR, quick manual handle search, toggling the Navigation Shard, toggling Auto-Polling, and toggling Chat Screenshot Recording.
 - **Session History:** Keeps a clean log of pilots you scanned during your session so you can bring back any card, copy a handle, or open their RSI profile with one click.
 - **100% External & EAC Safe:** Runs purely as a desktop overlay with no game hooks, no injection, and no modified game files.
 
@@ -68,7 +71,8 @@ Lock a target in **Star Citizen** (Borderless Windowed mode) and press your scan
    - **Pause / Resume Scanning**
    - **Manual Handle Search**
    - **Toggle Navigation Shard**
-   - **Toggle Comfort Auto-Polling** (`/showlocation`)
+   - **Toggle Auto-Polling** (`/showlocation`)
+   - **Toggle Chat Screenshots** *(optional)*
 
 ## Linux Notes (X11 & Wayland)
 
