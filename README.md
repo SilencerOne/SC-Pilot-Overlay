@@ -6,7 +6,7 @@
 ![Easy Anti-Cheat](https://img.shields.io/badge/Easy%20Anti--Cheat-100%25%20External-brightgreen?style=flat-square)
 [![Latest Release](https://img.shields.io/github/v/release/SilencerOne/SC-Pilot-Overlay?style=flat-square)](https://github.com/SilencerOne/SC-Pilot-Overlay/releases)
 
-**SC Pilot Overlay** is a lightweight desktop HUD for **Star Citizen** on Windows and Linux. Target or ping a ship in the verse to see the pilot's public **Roberts Space Industries (RSI) Citizen Profile** right on your screen, pull up an optional **Navigation Shard** for deep space coordinates, and get clear graphical cockpit alerts from **Star Citizen 5.0 live telemetry** without alt tabbing.
+**SC Pilot Overlay** is a lightweight desktop HUD for **Star Citizen** on Windows and Linux. Target or ping a ship in the verse to see the pilot's public **Roberts Space Industries (RSI) Citizen Profile** right on your screen, pull up an optional **Navigation Shard** for deep space coordinates, get clear graphical cockpit alerts from **Star Citizen 5.0 live telemetry**, and automatically capture space-saving **Chat Screenshots** of funny moments without alt tabbing.
 
 ## Pilot Intel in Seconds
 
@@ -26,16 +26,24 @@ Lock a target in **Star Citizen** (Borderless Windowed mode) and press your scan
 | ![Navigation Final Approach](docs/screenshots/nav_final_approach.png) | ![Navigation Beacon Mode](docs/screenshots/nav_beacons.png) |
 | **Cockpit Telemetry Warning** | **Settings Dialog** |
 | ![Telemetry Warning](docs/screenshots/telemetry_alert.png) | ![Settings Dialog](docs/screenshots/settings.png) |
-| **Chat Screenshot Recording** | |
-| ![Chat Recording](docs/screenshots/settings_chat_recording.png) | |
 
 ## Navigation Shard, Beacon Mode & Cockpit Alerts
 
 - **On Demand Navigation Shard (Auto Mode Default):** Always starts hidden so your screen stays clean. Open it via your chosen hotkey or the tray menu whenever you want to paste target coordinates (including TripDisruptor lines), track `/showlocation` fixes from your clipboard, or start **Auto-Polling** (with optional **Obfuscation Mode** using random 2–7 s intervals) for live 3D flight-vector guidance — including a **3D ILS glide-path tunnel**, live **CPA miss-distance vector**, automatic zoom scale (`250 km` down to `500 m`), meter countdown below 1 km, and **live Quantum Travel interpolation & drop-out guidance** (`DROP @ ...` / `DROP OUT NOW!`). Switch between clean **Auto Mode** and **Manual Anchor Mode** with one click in the header, or lock into compact Flight Mode.
 - **Beacon Mode (Save & Return to Any Position):** Park your ship in deep space, mark a wreck, or drop a loot stash marker with one click (`SAVE` or the `BEACONS` drawer inside the Navigation Shard). Beacons are saved persistently with custom names so you can navigate straight back to them anytime or copy coordinates for wingmen.
-- **Space-Efficient Chat Screenshot Recording:** Capture funny or memorable Star Citizen chat moments automatically from your calibrated Chat Window (Zone 4) under **Settings → Chat Recording** (or via System Tray / optional custom hotkey). Configurable interval (default 3 s), custom target folder, `chat_YYYY-MM-DD_HH-MM-SS.webp` filenames, WebP compression, and automatic unchanged-frame skipping to save disk space.
 - **Star Citizen 5.0 Live Telemetry (Optional):** Connect locally to Star Citizen's built in Game Telemetry stream with your in game passphrase for smoother live distance estimates and instant ship status. If disabled or unavailable, everything falls back quietly to standard fixes.
 - **Graphical Cockpit Alerts & Quantum Travel HUD:** Enabled by default whenever telemetry is active — opens a sleek, animated Obsidian-Glass HUD card with custom vector emblems, an animated **Quantum Travel route tracker** (moving arrow, centered progress percentage, remaining distance, and prominent ETE countdown for the entire jump), pulsing danger/caution highlights, and graphical status bars only when needed (**live Helmet On/Off detection** via `Game.log`, O2 drop, low fuel, **airborne landing gear down**, low vitals, or 3-second Armistice Zone notices).
+
+## Chat Screenshot Recording
+
+Never miss a funny or memorable moment in Star Citizen's chat again. **Settings → Chat Recording** automatically captures your calibrated Chat Window (**Zone 4**) while keeping disk usage minimal:
+
+- **Configurable Interval:** Default **3 seconds** (adjustable from `1` to `300` seconds).
+- **Space-Saving Format:** Saves compressed **WebP** images (`quality=78`, JPEG fallback) and **automatically skips unchanged frames** when the chat is quiet.
+- **Date & Time Filenames:** Every shot is saved cleanly as `chat_YYYY-MM-DD_HH-MM-SS.webp` in your chosen target folder (with **Browse...** and **Open Folder** buttons).
+- **Focus-Aware & Flexible Control:** Only records while **Star Citizen** is active (optional). Start or stop anytime via **Settings → Chat Recording**, the **System Tray**, or your own custom hotkey under **Settings → Hotkeys**.
+
+![Chat Screenshot Recording](docs/screenshots/settings_chat_recording.png)
 
 ## What Makes It Nice to Fly With
 
