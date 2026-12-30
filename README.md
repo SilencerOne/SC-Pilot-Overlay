@@ -1,6 +1,6 @@
 # SC Pilot Overlay: Star Citizen Pilot, Nav & Telemetry HUD
 
-![Star Citizen](https://img.shields.io/badge/Star%20Citizen-Live%204.x%20%2F%205.0-00d2ff?style=flat-square)
+![Star Citizen](https://img.shields.io/badge/Star%20Citizen-Live%205.0-00d2ff?style=flat-square)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%26%20Linux-informational?style=flat-square)
 ![License](https://img.shields.io/badge/License-Freeware-gold?style=flat-square)
 ![Easy Anti-Cheat](https://img.shields.io/badge/Easy%20Anti--Cheat-100%25%20External-brightgreen?style=flat-square)
